@@ -1,0 +1,170 @@
+/* ==========================================================================
+   Skibui Technologies - Responsive Layout Rules
+   Targets: Desktop, Laptop, Tablet, Android & iPhone
+   ========================================================================== */
+
+@media (max-width: 1120px) {
+  .nav-menu {
+    gap: 2px;
+  }
+
+  .nav-link {
+    padding: 8px 10px;
+    font-size: 0.85rem;
+  }
+
+  .grid-4 {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .footer-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 992px) {
+  .nav-menu,
+  .nav-actions .btn-consult-desktop {
+    display: none;
+  }
+
+  .nav-toggle {
+    display: inline-flex;
+  }
+
+  .hero {
+    padding: 48px 0 64px;
+  }
+
+  .hero-grid,
+  .contact-layout,
+  .skibuitronics-banner {
+    grid-template-columns: 1fr;
+    gap: 36px;
+  }
+
+  .grid-3 {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .floating-stat.pos-top-left {
+    top: 6px;
+    left: 6px;
+  }
+
+  .floating-stat.pos-bottom-left {
+    bottom: 12px;
+    left: 6px;
+  }
+
+  .floating-stat.pos-bottom-right {
+    bottom: 6px;
+    right: 6px;
+  }
+}
+
+@media (max-width: 768px) {
+  .section {
+    padding: 64px 0;
+  }
+
+  .section-header {
+    margin-bottom: 36px;
+  }
+
+  .grid-2,
+  .grid-3,
+  .grid-4,
+  .form-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .skibuitronics-banner {
+    padding: 30px 22px;
+  }
+
+  .form-card {
+    padding: 24px 20px;
+  }
+
+  .dash-metrics {
+    grid-template-columns: 1fr;
+  }
+
+  .dash-code-row {
+    grid-template-columns: 1fr;
+  }
+
+  .floating-stat {
+    position: static;
+    margin-top: 12px;
+  }
+
+  .hero-visual {
+    padding: 0;
+  }
+
+  .filter-toolbar {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .search-box {
+    min-width: 100%;
+    flex: 1 1 auto;
+  }
+
+  .footer-grid {
+    grid-template-columns: 1fr;
+    gap: 28px;
+  }
+
+  .toast-container {
+    left: 16px;
+    right: 16px;
+    bottom: 16px;
+    max-width: none;
+  }
+}
+
+@media (max-width: 480px) {
+  .container {
+    padding: 0 16px;
+  }
+
+  .hero-actions {
+    flex-direction: column;
+  }
+
+  .hero-actions .btn {
+    width: 100%;
+  }
+
+  .card-footer-actions {
+    flex-direction: column;
+  }
+
+  .card-footer-actions .btn {
+    width: 100%;
+  }
+
+  .modal-header,
+  .modal-body {
+    padding-left: 18px;
+    padding-right: 18px;
+  }
+
+  .brand-name {
+    font-size: 0.96rem;
+  }
+
+  .brand-logo-box {
+    height: 36px;
+    padding: 2px 6px;
+  }
+
+  .brand-logo-img {
+    height: 28px;
+    width: 68px;
+  }
+}

@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Electronics Store (SKIBUITRONICS) | Skibui Technologies Viluppuram</title>
+  <meta name="description" content="Browse SKIBUITRONICS electronics catalog: Arduino boards, ESP32 products, Raspberry Pi accessories, sensors, robotics kits, and IoT starter kits in Viluppuram." />
+  <link rel="icon" type="image/jpeg" href="assets/images/logo.jpg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Plus+Jakarta+Sans:wght@600;700;800&amp;display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/animations.css" />
+  <link rel="stylesheet" href="css/responsive.css" />
+  <script src="https://unpkg.com/lucide@latest" defer></script>
+</head>
+<body>
+  <header class="navbar" id="navbar">
+    <div class="container nav-container">
+      <a href="index.html" class="brand" aria-label="Skibui Technologies Home">
+        <span class="brand-logo-box">
+          <img src="assets/images/logo.jpg" alt="Skibui Technologies Logo" class="brand-logo-img" />
+        </span>
+        <span class="brand-text">
+          <span class="brand-name">Skibui</span>
+          <span class="brand-sub">Technologies</span>
+        </span>
+      </a>
+
+      <nav class="nav-menu" aria-label="Primary navigation">
+        <a href="index.html" class="nav-link" data-page="index.html">Home</a>
+        <a href="services.html" class="nav-link" data-page="services.html">IT Services</a>
+        <a href="training.html" class="nav-link" data-page="training.html">Training &amp; Internships</a>
+        <a href="projects.html" class="nav-link" data-page="projects.html">Final Year Projects</a>
+        <a href="electronics.html" class="nav-link" data-page="electronics.html">Electronics Store</a>
+        <a href="contact.html" class="nav-link" data-page="contact.html">Contact</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button type="button" class="btn btn-primary btn-sm btn-consult-desktop" data-open-quote="Custom Software Development">
+          Get Free Consultation
+        </button>
+        <button type="button" class="nav-toggle" id="navToggle" aria-label="Toggle mobile navigation" aria-expanded="false" aria-controls="mobileMenu">
+          <i data-lucide="menu"></i>
+        </button>
+      </div>
+    </div>
+
+    <div class="mobile-menu" id="mobileMenu" aria-label="Mobile navigation">
+      <a href="index.html" class="nav-link" data-page="index.html">Home</a>
+      <a href="services.html" class="nav-link" data-page="services.html">IT Services</a>
+      <a href="training.html" class="nav-link" data-page="training.html">Training &amp; Internships</a>
+      <a href="projects.html" class="nav-link" data-page="projects.html">Final Year Projects</a>
+      <a href="electronics.html" class="nav-link" data-page="electronics.html">Electronics Store</a>
+      <a href="contact.html" class="nav-link" data-page="contact.html">Contact</a>
+      <button type="button" class="btn btn-primary" data-open-quote="Custom Software Development">Get Free Consultation</button>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-hero">
+      <div class="container page-hero-content">
+        <div class="breadcrumb">
+          <a href="index.html">Home</a>
+          <span>/</span>
+          <span>Electronics Store</span>
+        </div>
+        <h1>SKIBUITRONICS Electronics &amp; IoT Component Catalog</h1>
+        <p>
+          Explore lab-tested microcontrollers, sensors, Raspberry Pi accessories, robotics chassis, and IoT starter kits. Enquire online for instant availability and student pricing in Viluppuram.
+        </p>
+        <div style="margin-top:26px;display:flex;flex-wrap:wrap;gap:12px;">
+          <button type="button" class="btn btn-primary" data-enquire-product="Custom BOM / Bulk College Order">Request Bulk College BOM Quote</button>
+          <a href="#electronics-catalog" class="btn btn-outline-light">Search Components</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-light" id="electronics-catalog">
+      <div class="container">
+        <div class="section-header" data-reveal>
+          <span class="section-badge">Hardware Inventory Showcase</span>
+          <h2 class="section-title">Browse <span class="text-gradient">Components &amp; Kits</span></h2>
+          <p class="section-subtitle">Filter by hardware category or search by board, sensor, or kit name. Click Enquire Now to check availability or reserve for pickup.</p>
+        </div>
+
+        <div class="filter-toolbar" data-reveal>
+          <div class="filter-tabs" id="electronicsFilters" role="tablist" aria-label="Electronics category filters">
+            <button type="button" class="filter-btn active" data-filter="All">All Products</button>
+            <button type="button" class="filter-btn" data-filter="Development Boards">Development Boards</button>
+            <button type="button" class="filter-btn" data-filter="Sensors &amp; Modules">Sensors &amp; Modules</button>
+            <button type="button" class="filter-btn" data-filter="Arduino Components">Arduino Components</button>
+            <button type="button" class="filter-btn" data-filter="ESP32 Products">ESP32 Products</button>
+            <button type="button" class="filter-btn" data-filter="Raspberry Pi Accessories">Raspberry Pi Accessories</button>
+            <button type="button" class="filter-btn" data-filter="Robotics Kits">Robotics Kits</button>
+            <button type="button" class="filter-btn" data-filter="IoT Starter Kits">IoT Starter Kits</button>
+          </div>
+
+          <div class="search-box">
+            <i data-lucide="search"></i>
+            <input type="search" id="productSearch" class="search-input" placeholder="Search ESP32, Arduino, DHT22, Robot..." aria-label="Search electronics catalog" />
+          </div>
+        </div>
+
+        <div style="margin-bottom:22px;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px;">
+          <span id="electronicsCount" style="font-size:0.9rem;font-weight:600;color:var(--slate-600);">Showing 14 of 14 Components</span>
+          <span style="font-size:0.84rem;color:var(--slate-500);">Catalog enquiry only &bull; Pickup at KK Rd, Viluppuram</span>
+        </div>
+
+        <div class="grid-3" id="electronicsGrid" data-reveal></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <a href="index.html" class="brand">
+            <span class="brand-logo-box">
+              <img src="assets/images/logo.jpg" alt="Skibui Technologies Logo" class="brand-logo-img" />
+            </span>
+            <span class="brand-text">
+              <span class="brand-name" style="color:#FFFFFF;">Skibui</span>
+              <span class="brand-sub" style="color:#22D3EE;">Technologies</span>
+            </span>
+          </a>
+          <p class="footer-brand-desc">
+            A hybrid IT software development company, hands-on student training &amp; internship center, IEEE academic project hub, and SKIBUITRONICS hardware store in Viluppuram, Tamil Nadu.
+          </p>
+          <div class="social-row">
+            <a href="https://www.instagram.com/skibui_technologies/" target="_blank" rel="noopener noreferrer" class="social-btn">
+              <i data-lucide="instagram"></i><span>Instagram</span>
+            </a>
+            <a href="https://wa.me/919360182271" target="_blank" rel="noopener noreferrer" class="social-btn">
+              <i data-lucide="message-circle"></i><span>WhatsApp</span>
+            </a>
+          </div>
+        </div>
+        <div>
+          <h3 class="footer-title">Quick Navigation</h3>
+          <ul class="footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="services.html">IT Services</a></li>
+            <li><a href="training.html">Training &amp; Internships</a></li>
+            <li><a href="projects.html">Final Year Projects</a></li>
+            <li><a href="electronics.html">Electronics Store</a></li>
+            <li><a href="contact.html">Contact Us</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3 class="footer-title">Solutions &amp; Programs</h3>
+          <ul class="footer-links">
+            <li><a href="services.html">Website &amp; MERN Development</a></li>
+            <li><a href="services.html">Android Apps &amp; UI/UX</a></li>
+            <li><a href="training.html">Full Stack &amp; AI Training</a></li>
+            <li><a href="projects.html">AI, ML &amp; IoT IEEE Projects</a></li>
+            <li><a href="electronics.html">SKIBUITRONICS Components</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3 class="footer-title">Viluppuram Office</h3>
+          <div class="footer-contact-list">
+            <div class="footer-contact-item">
+              <i data-lucide="map-pin"></i>
+              <span>KK Rd, opposite Guru Mahal Road, Arumugam Layout, V. Marudur, Viluppuram, Tamil Nadu 605103.</span>
+            </div>
+            <div class="footer-contact-item">
+              <i data-lucide="phone"></i>
+              <div><a href="tel:+919360182271">+91 93601 82271</a><br /><a href="tel:+919344767092">+91 93447 67092</a></div>
+            </div>
+            <div class="footer-contact-item">
+              <i data-lucide="mail"></i>
+              <a href="mailto:admin@skibui.in">admin@skibui.in</a>
+            </div>
+            <div class="footer-contact-item">
+              <i data-lucide="clock"></i>
+              <span>Mon – Sat: 9:30 AM – 7:00 PM<br />Sunday: By Appointment</span>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 Skibui Technologies. All Rights Reserved.</p>
+        <p>Viluppuram, Tamil Nadu &bull; Software &bull; Training &bull; SKIBUITRONICS</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/validation.js" defer></script>
+  <script src="js/modal.js" defer></script>
+  <script src="js/navigation.js" defer></script>
+  <script src="js/electronics.js" defer></script>
+  <script src="js/main.js" defer></script>
+</body>
+</html>

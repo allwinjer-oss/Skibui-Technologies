@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 380" width="640" height="380">
+  <defs>
+    <linearGradient id="mapBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#EFF6FF"/>
+      <stop offset="100%" stop-color="#E2E8F0"/>
+    </linearGradient>
+  </defs>
+  <rect width="640" height="380" rx="18" fill="url(#mapBg)"/>
+  <!-- City blocks -->
+  <g fill="#FFFFFF" opacity="0.78">
+    <rect x="30" y="30" width="170" height="110" rx="12"/>
+    <rect x="240" y="30" width="160" height="110" rx="12"/>
+    <rect x="440" y="30" width="170" height="110" rx="12"/>
+    <rect x="30" y="185" width="170" height="150" rx="12"/>
+    <rect x="240" y="185" width="160" height="150" rx="12"/>
+    <rect x="440" y="185" width="170" height="150" rx="12"/>
+  </g>
+  <!-- Roads -->
+  <rect x="0" y="150" width="640" height="28" fill="#CBD5E1"/>
+  <rect x="0" y="158" width="640" height="12" fill="#FFFFFF"/>
+  <rect x="208" y="0" width="24" height="380" fill="#CBD5E1"/>
+  <rect x="408" y="0" width="24" height="380" fill="#CBD5E1"/>
+  <!-- Road Labels -->
+  <rect x="44" y="152" width="132" height="22" rx="11" fill="#0F172A"/>
+  <text x="110" y="167" text-anchor="middle" font-family="Arial, sans-serif" font-size="11" font-weight="700" fill="#FFFFFF">KK Road (NH)</text>
+  <rect x="352" y="244" width="134" height="22" rx="11" fill="#334155"/>
+  <text x="419" y="259" text-anchor="middle" font-family="Arial, sans-serif" font-size="10.5" font-weight="700" fill="#FFFFFF">Guru Mahal Road</text>
+  <!-- Landmarks -->
+  <rect x="458" y="205" width="136" height="32" rx="8" fill="#DBEAFE"/>
+  <text x="526" y="225" text-anchor="middle" font-family="Arial, sans-serif" font-size="11" font-weight="700" fill="#1D4ED8">Opp. Guru Mahal</text>
+  <rect x="52" y="64" width="128" height="32" rx="8" fill="#ECFEFF"/>
+  <text x="116" y="84" text-anchor="middle" font-family="Arial, sans-serif" font-size="11" font-weight="700" fill="#0891B2">V. Marudur</text>
+  <rect x="255" y="268" width="132" height="32" rx="8" fill="#F1F5F9"/>
+  <text x="321" y="288" text-anchor="middle" font-family="Arial, sans-serif" font-size="11" font-weight="600" fill="#475569">Arumugam Layout</text>
+  <!-- Pin -->
+  <circle cx="320" cy="142" r="28" fill="#2563EB" opacity="0.22"/>
+  <path d="M320 76 C296 76 278 94 278 117 C278 148 320 184 320 184 C320 184 362 148 362 117 C362 94 344 76 320 76 Z" fill="#2563EB"/>
+  <circle cx="320" cy="116" r="15" fill="#FFFFFF"/>
+  <circle cx="320" cy="116" r="7" fill="#06B6D4"/>
+  <!-- Info Card -->
+  <rect x="220" y="24" width="204" height="44" rx="12" fill="#0F172A"/>
+  <text x="322" y="44" text-anchor="middle" font-family="Arial, sans-serif" font-size="12" font-weight="700" fill="#FFFFFF">Skibui Technologies</text>
+  <text x="322" y="59" text-anchor="middle" font-family="Arial, sans-serif" font-size="10" fill="#22D3EE">Viluppuram, TN 605103</text>
+</svg>
