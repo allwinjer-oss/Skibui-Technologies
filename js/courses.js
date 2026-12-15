@@ -207,63 +207,10 @@
         '<div class="tag-list">' + tagsHtml + '</div>' +
         '<ul class="deliverables-list">' + outcomesHtml + '</ul>' +
         '<div class="card-footer-actions">' +
-          '<button type="button" class="btn btn-primary btn-sm" data-enroll-course="' + course.title + '">Enroll Now</button>' +
-          '<button type="button" class="btn btn-secondary btn-sm" data-download-syllabus="' + course.id + '">Download Syllabus</button>' +
+          '<button type="button" class="btn btn-primary btn-sm" style="width:100%;" data-enroll-course="' + course.title + '">Enroll Now</button>' +
         '</div>' +
       '</article>'
     );
-  }
-
-  function downloadCourseSyllabus(courseId) {
-    var course = COURSES.find(function (c) { return c.id === courseId; });
-    if (!course) return;
-
-    var content = [
-      '====================================================================',
-      'SKIBUI TECHNOLOGIES — COURSE & INTERNSHIP SYLLABUS',
-      'Viluppuram, Tamil Nadu | +91 93601 82271 | admin@skibui.in',
-      '====================================================================',
-      '',
-      'Course Title   : ' + course.title,
-      'Track          : ' + course.category,
-      'Duration       : ' + course.duration,
-      'Delivery Mode  : ' + course.mode,
-      '',
-      'Overview:',
-      course.description,
-      '',
-      'Core Technologies Covered:',
-      '- ' + course.tags.join(', '),
-      '',
-      'Key Learning Outcomes:',
-      course.outcomes.map(function (o, idx) { return (idx + 1) + '. ' + o; }).join('\n'),
-      '',
-      'Program Highlights:',
-      '- 1-on-1 Mentorship & Hands-on Lab Sessions',
-      '- Real-Time Live Project Implementation',
-      '- Internship Completion Certificate & Resume Review',
-      '',
-      'Visit us: KK Rd, opposite Guru Mahal Road, Arumugam Layout,',
-      'V. Marudur, Viluppuram, Tamil Nadu 605103.'
-    ].join('\n');
-
-    var blob = new Blob([content], { type: 'text/plain;charset=utf-8' });
-    var url = URL.createObjectURL(blob);
-    var a = document.createElement('a');
-    a.href = url;
-    a.download = course.id + '-syllabus-skibui.txt';
-    document.body.appendChild(a);
-    a.click();
-    document.body.removeChild(a);
-    setTimeout(function () { URL.revokeObjectURL(url); }, 1000);
-
-    if (window.SkibuiValidation) {
-      window.SkibuiValidation.showToast(
-        'Syllabus Downloaded',
-        course.title + ' syllabus has been saved to your device.',
-        'success'
-      );
-    }
   }
 
   function ensureEnrollmentModal() {
@@ -379,20 +326,9 @@
     }
   }
 
-  function renderHomePopularCourses() {
-    var homeGrid = document.getElementById('homePopularCourses');
-    if (!homeGrid) return;
-    var featuredIds = ['fullstack-web', 'artificial-intelligence', 'ui-ux-design'];
-    var featured = COURSES.filter(function (c) {
-      return featuredIds.indexOf(c.id) !== -1;
-    });
-    homeGrid.innerHTML = featured.map(createCourseCard).join('');
-  }
-
   document.addEventListener('DOMContentLoaded', function () {
     ensureEnrollmentModal();
     renderCourses('All');
-    renderHomePopularCourses();
 
     var filterContainer = document.getElementById('courseFilters');
     if (filterContainer) {
@@ -411,12 +347,6 @@
       var enrollBtn = e.target.closest('[data-enroll-course]');
       if (enrollBtn) {
         openEnrollModal(enrollBtn.getAttribute('data-enroll-course'));
-        return;
-      }
-
-      var syllabusBtn = e.target.closest('[data-download-syllabus]');
-      if (syllabusBtn) {
-        downloadCourseSyllabus(syllabusBtn.getAttribute('data-download-syllabus'));
       }
     });
   });

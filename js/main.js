@@ -104,7 +104,7 @@
         '<ul class="deliverables-list">' + delivHtml + '</ul>' +
         '<div class="tag-list">' + tagsHtml + '</div>' +
         '<div class="card-footer-actions">' +
-          '<button type="button" class="btn btn-primary btn-sm" data-open-quote="' + service.title + '">Request a Quote</button>' +
+          '<button type="button" class="btn btn-primary btn-sm" style="width:100%;" data-open-quote="' + service.title + '">Request a Quote</button>' +
         '</div>' +
       '</article>'
     );
@@ -114,12 +114,6 @@
     var servicesGrid = document.getElementById('servicesGrid');
     if (servicesGrid) {
       servicesGrid.innerHTML = SERVICES.map(createServiceCard).join('');
-    }
-
-    var homeServicesGrid = document.getElementById('homeFeaturedServices');
-    if (homeServicesGrid) {
-      var featured = SERVICES.slice(0, 3);
-      homeServicesGrid.innerHTML = featured.map(createServiceCard).join('');
     }
   }
 
@@ -170,7 +164,7 @@
           }
         });
       },
-      { threshold: 0.1, rootMargin: '0px 0px -30px 0px' }
+      { threshold: 0.08, rootMargin: '0px 0px -20px 0px' }
     );
 
     revealEls.forEach(function (el) { observer.observe(el); });
@@ -180,7 +174,6 @@
     var contactForm = document.getElementById('contactEnquiryForm');
     if (!contactForm || !window.SkibuiValidation) return;
 
-    // Pre-select enquiry type from URL query parameter if present
     var params = new URLSearchParams(window.location.search);
     var typeParam = params.get('type');
     var select = document.getElementById('contactEnquiryType');

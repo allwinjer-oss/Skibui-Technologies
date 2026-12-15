@@ -13,7 +13,7 @@
         'Automated real-time classroom and workplace attendance system using facial recognition embeddings, anti-spoofing liveness detection, and automated CSV/dashboard reporting.',
       techStack: ['Python', 'OpenCV', 'FaceNet / dlib', 'Flask', 'SQLite'],
       hardware: 'HD Webcam / Laptop Camera (Optional Raspberry Pi 4 + Pi Camera)',
-      deliverables: ['IEEE Base Paper & Abstract', 'Complete Source Code & Dataset', 'Architecture & UML Diagrams', 'Viva Voce PPT & Live Demo']
+      deliverables: ['IEEE Base Paper & Abstract', 'Complete Source Code & Dataset', 'Architecture & UML Diagrams', 'Viva Voce PPT & Complete Walkthrough']
     },
     {
       id: 'ml-disease-prediction',
@@ -46,7 +46,7 @@
         'Wi-Fi and voice-ready smart home appliance controller with manual override switches, energy scheduling, and real-time mobile telemetry.',
       techStack: ['ESP32', 'C++', 'WebSockets / MQTT', 'Mobile App / Web UI'],
       hardware: 'ESP32-WROOM-32, 4-Channel Optocoupler Relay Module, DHT11, 5V Power Supply',
-      deliverables: ['Working Hardware Prototype', 'Mobile & Web Control Code', 'Block Diagram & Documentation', 'Live Lab Demonstration']
+      deliverables: ['Working Hardware Prototype', 'Mobile & Web Control Code', 'Block Diagram & Documentation', 'Lab Guidance & Support']
     },
     {
       id: 'ai-fake-news',
@@ -101,7 +101,7 @@
         'Multi-sensor autonomous navigation rover capable of obstacle avoidance, path correction, and wireless telemetry monitoring for warehouse or campus transport.',
       techStack: ['Arduino Mega / ESP32', 'Embedded C++', 'Ultrasonic & IR Fusion', 'PID Control'],
       hardware: '4WD Chassis, Arduino Mega/Uno, L298N Motor Driver, HC-SR04 Array, Li-Ion Battery Pack',
-      deliverables: ['Assembled Autonomous Rover', 'Firmware & Sensor Calibration', 'Hardware Architecture Report', 'Testing & Demo Session']
+      deliverables: ['Assembled Autonomous Rover', 'Firmware & Sensor Calibration', 'Hardware Architecture Report', 'Testing & Support']
     },
     {
       id: 'face-recognition-security',
@@ -134,7 +134,7 @@
         '4-DOF articulated robotic arm controlled wirelessly via hand-tilt accelerometer gestures for hazardous material handling and automation labs.',
       techStack: ['Arduino Nano', 'ESP-NOW / NRF24L01', 'C++', 'Servo Kinematics'],
       hardware: '4-DOF Robotic Arm Frame, 4x MG995/SG90 Servos, MPU6050 Gyro Sensor, 2x Arduino',
-      deliverables: ['Calibrated Arm + Glove Controller', 'Transmitter & Receiver Code', 'Mechanical & Circuit Docs', 'Live Lab Demo']
+      deliverables: ['Calibrated Arm + Glove Controller', 'Transmitter & Receiver Code', 'Mechanical & Circuit Docs', 'Lab Guidance']
     }
   ];
 
@@ -156,8 +156,7 @@
         '<div class="tag-list">' + tagsHtml + '</div>' +
         '<p style="font-size:0.83rem;color:var(--slate-600);margin-top:4px;"><strong>Hardware:</strong> ' + project.hardware + '</p>' +
         '<div class="card-footer-actions">' +
-          '<button type="button" class="btn btn-secondary btn-sm" data-project-details="' + project.id + '">View Details</button>' +
-          '<button type="button" class="btn btn-primary btn-sm" data-book-demo="' + project.title + '">Book Project Demo</button>' +
+          '<button type="button" class="btn btn-primary btn-sm" style="width:100%;" data-project-details="' + project.id + '">View Details</button>' +
         '</div>' +
       '</article>'
     );
@@ -181,91 +180,6 @@
           '</div>' +
         '</div>';
       document.body.insertAdjacentHTML('beforeend', detailHtml);
-    }
-
-    if (!document.getElementById('projectDemoModal')) {
-      var optionsHtml = PROJECTS.map(function (p) {
-        return '<option value="' + p.title + '">' + p.title + '</option>';
-      }).join('');
-
-      var demoHtml =
-        '<div class="modal-backdrop" id="projectDemoModal" role="dialog" aria-modal="true" aria-labelledby="projDemoTitle">' +
-          '<div class="modal-dialog">' +
-            '<div class="modal-header">' +
-              '<div>' +
-                '<h3 class="modal-title" id="projDemoTitle">Book a Final Year Project Demo</h3>' +
-                '<p class="modal-subtitle">Schedule an in-person lab walkthrough in Viluppuram or live online demo.</p>' +
-              '</div>' +
-              '<button type="button" class="modal-close" data-close-modal="projectDemoModal" aria-label="Close modal">' +
-                '<svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg>' +
-              '</button>' +
-            '</div>' +
-            '<div class="modal-body">' +
-              '<form id="projectDemoForm" novalidate>' +
-                '<div class="form-grid">' +
-                  '<div class="form-group">' +
-                    '<label class="form-label" for="demoStudentName">Student Name *</label>' +
-                    '<input class="form-control" id="demoStudentName" type="text" placeholder="e.g. Arun Kumar" data-validate="min3" required />' +
-                    '<span class="error-text"></span>' +
-                  '</div>' +
-                  '<div class="form-group">' +
-                    '<label class="form-label" for="demoPhone">Phone / WhatsApp *</label>' +
-                    '<input class="form-control" id="demoPhone" type="tel" placeholder="+91 98765 43210" data-validate="phone" required />' +
-                    '<span class="error-text"></span>' +
-                  '</div>' +
-                  '<div class="form-group">' +
-                    '<label class="form-label" for="demoEmail">Email Address *</label>' +
-                    '<input class="form-control" id="demoEmail" type="email" placeholder="student@college.edu" data-validate="email" required />' +
-                    '<span class="error-text"></span>' +
-                  '</div>' +
-                  '<div class="form-group">' +
-                    '<label class="form-label" for="demoCollege">College &amp; Department *</label>' +
-                    '<input class="form-control" id="demoCollege" type="text" placeholder="e.g. CSE / ECE / IT" data-validate="min3" required />' +
-                    '<span class="error-text"></span>' +
-                  '</div>' +
-                '</div>' +
-                '<div class="form-group">' +
-                  '<label class="form-label" for="demoProjectSelect">Selected Project *</label>' +
-                  '<select class="form-control" id="demoProjectSelect" required>' +
-                    '<option value="">Choose a project</option>' +
-                    optionsHtml +
-                    '<option value="Custom Project Idea">Custom Project Idea</option>' +
-                  '</select>' +
-                  '<span class="error-text"></span>' +
-                '</div>' +
-                '<div class="form-group">' +
-                  '<label class="form-label" for="demoMode">Preferred Demo Mode *</label>' +
-                  '<select class="form-control" id="demoMode" required>' +
-                    '<option value="">Select mode</option>' +
-                    '<option value="Offline Lab Visit (Viluppuram)">Offline Lab Visit (Viluppuram)</option>' +
-                    '<option value="Live Google Meet / Screen Share">Live Google Meet / Screen Share</option>' +
-                  '</select>' +
-                  '<span class="error-text"></span>' +
-                '</div>' +
-                '<button type="submit" class="btn btn-primary" style="width:100%">Request Project Demo</button>' +
-              '</form>' +
-            '</div>' +
-          '</div>' +
-        '</div>';
-
-      document.body.insertAdjacentHTML('beforeend', demoHtml);
-
-      var form = document.getElementById('projectDemoForm');
-      if (window.SkibuiValidation) {
-        window.SkibuiValidation.attachLiveValidation(form);
-        form.addEventListener('submit', function (e) {
-          e.preventDefault();
-          if (!window.SkibuiValidation.validateForm(form)) return;
-          var proj = document.getElementById('demoProjectSelect').value;
-          window.SkibuiValidation.showToast(
-            'Project Demo Booked!',
-            'Our project mentor will schedule your demo for "' + proj + '" shortly.',
-            'success'
-          );
-          form.reset();
-          window.SkibuiModal.close('projectDemoModal');
-        });
-      }
     }
   }
 
@@ -295,20 +209,11 @@
       '<h4 style="margin-bottom:8px;">What You Receive (IEEE Standard Support)</h4>' +
       '<ul class="deliverables-list">' + deliverables + '</ul>' +
       '<div class="card-footer-actions" style="padding-top:16px;">' +
-        '<button type="button" class="btn btn-primary" data-book-demo-from-detail="' + p.title + '">Book Project Demo</button>' +
+        '<a href="#contact" class="btn btn-primary" data-close-modal="projectDetailModal">Enquire About This Project</a>' +
         '<button type="button" class="btn btn-secondary" data-close-modal="projectDetailModal">Close</button>' +
       '</div>';
 
     window.SkibuiModal.open('projectDetailModal');
-  }
-
-  function openProjectDemoModal(projectTitle) {
-    ensureProjectModals();
-    var select = document.getElementById('demoProjectSelect');
-    if (select && projectTitle) {
-      select.value = projectTitle;
-    }
-    window.SkibuiModal.open('projectDemoModal');
   }
 
   function renderProjects(domain) {
@@ -327,20 +232,9 @@
     }
   }
 
-  function renderHomeFeaturedProjects() {
-    var grid = document.getElementById('homeFeaturedProjects');
-    if (!grid) return;
-    var featuredIds = ['ai-smart-attendance', 'iot-smart-agriculture', 'autonomous-robotics'];
-    var featured = PROJECTS.filter(function (p) {
-      return featuredIds.indexOf(p.id) !== -1;
-    });
-    grid.innerHTML = featured.map(createProjectCard).join('');
-  }
-
   document.addEventListener('DOMContentLoaded', function () {
     ensureProjectModals();
     renderProjects('All');
-    renderHomeFeaturedProjects();
 
     var filterContainer = document.getElementById('projectFilters');
     if (filterContainer) {
@@ -359,19 +253,6 @@
       var detailBtn = e.target.closest('[data-project-details]');
       if (detailBtn) {
         openProjectDetails(detailBtn.getAttribute('data-project-details'));
-        return;
-      }
-
-      var demoBtn = e.target.closest('[data-book-demo]');
-      if (demoBtn) {
-        openProjectDemoModal(demoBtn.getAttribute('data-book-demo'));
-        return;
-      }
-
-      var detailDemoBtn = e.target.closest('[data-book-demo-from-detail]');
-      if (detailDemoBtn) {
-        window.SkibuiModal.close('projectDetailModal');
-        openProjectDemoModal(detailDemoBtn.getAttribute('data-book-demo-from-detail'));
       }
     });
   });
