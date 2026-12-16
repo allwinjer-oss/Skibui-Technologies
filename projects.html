@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="theme-color" content="#0d0816" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Final Year Projects | Skibui Technologies — AI, IoT, Web &amp; Robotics IEEE Projects</title>
+  <meta name="description" content="IEEE-standard Final Year &amp; Mini Projects in AI &amp; Machine Learning, IoT &amp; Embedded Systems, Web &amp; Mobile Apps, and Robotics in Viluppuram." />
+  <link rel="icon" type="image/jpeg" href="assets/images/logo.jpg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Plus+Jakarta+Sans:wght@600;700;800&amp;display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/animations.css" />
+  <link rel="stylesheet" href="css/responsive.css" />
+  <link rel="stylesheet" href="css/enhancements.css" />
+  <link rel="stylesheet" href="css/theme-dark.css" />
+  <script>try{var d=document.documentElement;d.classList.add('sk-js');if(!matchMedia('(prefers-reduced-motion: reduce)').matches&&(!sessionStorage.getItem('sk-seen')||sessionStorage.getItem('sk-nav')))d.classList.add('sk-cover')}catch(e){}</script>
+  <script src="https://unpkg.com/lucide@latest" defer></script>
+</head>
+<body>
+  <header class="navbar" id="navbar">
+    <div class="container nav-container">
+      <a href="index.html" class="brand" aria-label="Skibui Technologies Home">
+        <span class="brand-logo-box">
+          <img src="assets/images/logo.jpg" alt="Skibui Technologies Logo" class="brand-logo-img" />
+        </span>
+        <span class="brand-text">
+          <span class="brand-name">Skibui</span>
+          <span class="brand-sub">Technologies</span>
+        </span>
+      </a>
+
+      <nav class="nav-menu" aria-label="Primary navigation">
+        <a href="index.html" class="nav-link" data-page="index.html">Home</a>
+        <a href="services.html" class="nav-link" data-page="services.html">IT Services</a>
+        <a href="training.html" class="nav-link" data-page="training.html">Training &amp; Internships</a>
+        <a href="projects.html" class="nav-link" data-page="projects.html">Final Year Projects</a>
+        <a href="electronics.html" class="nav-link" data-page="electronics.html">Electronics Store</a>
+        <a href="contact.html" class="nav-link" data-page="contact.html">Contact</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button type="button" class="btn btn-primary btn-sm btn-consult-desktop" data-open-quote="Final Year Project Guidance">
+          Get Free Consultation
+        </button>
+        <button type="button" class="nav-toggle" id="navToggle" aria-label="Toggle mobile navigation" aria-expanded="false" aria-controls="mobileMenu">
+          <i data-lucide="menu"></i>
+        </button>
+      </div>
+    </div>
+
+    <div class="mobile-menu" id="mobileMenu" aria-label="Mobile navigation">
+      <a href="index.html" class="nav-link" data-page="index.html">Home</a>
+      <a href="services.html" class="nav-link" data-page="services.html">IT Services</a>
+      <a href="training.html" class="nav-link" data-page="training.html">Training &amp; Internships</a>
+      <a href="projects.html" class="nav-link" data-page="projects.html">Final Year Projects</a>
+      <a href="electronics.html" class="nav-link" data-page="electronics.html">Electronics Store</a>
+      <a href="contact.html" class="nav-link" data-page="contact.html">Contact</a>
+      <button type="button" class="btn btn-primary" data-open-quote="Final Year Project Guidance">Get Free Consultation</button>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-hero">
+      <div class="container page-hero-content">
+        <div class="breadcrumb">
+          <a href="index.html">Home</a>
+          <span>/</span>
+          <span>Final Year Projects</span>
+        </div>
+        <h1>IEEE-Standard Final Year &amp; Mini Academic Projects</h1>
+        <p>
+          Complete software and hardware project mentorship for B.E., B.Tech, M.E., MCA, BCA, and Diploma students—including base papers, live code demos, hardware kits, and viva coaching.
+        </p>
+        <div style="margin-top:26px;display:flex;flex-wrap:wrap;gap:12px;">
+          <button type="button" class="btn btn-primary" data-book-demo="AI-Based Smart Attendance System">Book a Project Demo</button>
+          <a href="#project-catalog" class="btn btn-outline-light">Explore Project Domains</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-light" id="project-catalog">
+      <div class="container">
+        <div class="section-header" data-reveal>
+          <span class="section-badge">Project Catalog</span>
+          <h2 class="section-title">Browse Projects by <span class="text-gradient">Engineering Domain</span></h2>
+          <p class="section-subtitle">Inspect project abstracts, tech stacks, and hardware specs or schedule a live demo session at our Viluppuram lab.</p>
+        </div>
+
+        <div class="filter-toolbar" data-reveal>
+          <div class="filter-tabs" id="projectFilters" role="tablist" aria-label="Project domain filters">
+            <button type="button" class="filter-btn active" data-filter="All">All Projects</button>
+            <button type="button" class="filter-btn" data-filter="AI &amp; Machine Learning">AI &amp; Machine Learning</button>
+            <button type="button" class="filter-btn" data-filter="IoT &amp; Embedded Systems">IoT &amp; Embedded Systems</button>
+            <button type="button" class="filter-btn" data-filter="Web &amp; Mobile Apps">Web &amp; Mobile Apps</button>
+            <button type="button" class="filter-btn" data-filter="Robotics">Robotics</button>
+          </div>
+          <span id="projectsCount" style="font-size:0.9rem;font-weight:600;color:var(--slate-600);">Showing 12 of 12 Projects</span>
+        </div>
+
+        <div class="grid-3" id="projectsGrid" data-reveal></div>
+      </div>
+    </section>
+
+    <!-- SKIBUITRONICS Hardware Banner -->
+    <section class="section section-white" id="skibuitronics">
+      <div class="container">
+        <div class="skibuitronics-banner" data-reveal>
+          <div>
+            <span class="section-badge" style="background:rgba(245,184,0,0.16);color:#ffd23f;border-color:rgba(255,210,63,0.3);">
+              SKIBUITRONICS
+            </span>
+            <h2 style="color:#FFFFFF;font-size:clamp(1.7rem,3vw,2.35rem);margin-bottom:14px;">
+              Need Genuine Hardware for Your IoT, Robotics, or Embedded Project?
+            </h2>
+            <p style="color:#d5cce8;">
+              Every hardware component used in our academic projects is stocked, bench-tested, and available individually or as complete project kits through SKIBUITRONICS.
+            </p>
+            <div class="hardware-chips">
+              <span class="hardware-chip">Arduino Boards</span>
+              <span class="hardware-chip">ESP32</span>
+              <span class="hardware-chip">Raspberry Pi</span>
+              <span class="hardware-chip">Sensors &amp; Modules</span>
+              <span class="hardware-chip">IoT Kits</span>
+              <span class="hardware-chip">Robotics Components</span>
+              <span class="hardware-chip">Embedded Systems Components</span>
+            </div>
+            <a href="electronics.html" class="btn btn-primary">
+              <span>Explore Electronics</span>
+              <i data-lucide="arrow-right"></i>
+            </a>
+          </div>
+          <div>
+            <img src="assets/images/skibuitronics-lab.svg" alt="SKIBUITRONICS Boards, Sensors and Robotics Kits" style="border-radius:20px;box-shadow:0 24px 50px rgba(0,0,0,0.4);" />
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <a href="index.html" class="brand">
+            <span class="brand-logo-box">
+              <img src="assets/images/logo.jpg" alt="Skibui Technologies Logo" class="brand-logo-img" />
+            </span>
+            <span class="brand-text">
+              <span class="brand-name" style="color:#FFFFFF;">Skibui</span>
+              <span class="brand-sub" style="color:#ffd23f;">Technologies</span>
+            </span>
+          </a>
+          <p class="footer-brand-desc">
+            A hybrid IT software development company, hands-on student training &amp; internship center, IEEE academic project hub, and SKIBUITRONICS hardware store in Viluppuram, Tamil Nadu.
+          </p>
+          <div class="social-row">
+            <a href="https://www.instagram.com/skibui_technologies/" target="_blank" rel="noopener noreferrer" class="social-btn">
+              <i data-lucide="instagram"></i><span>Instagram</span>
+            </a>
+            <a href="https://wa.me/919360182271" target="_blank" rel="noopener noreferrer" class="social-btn">
+              <i data-lucide="message-circle"></i><span>WhatsApp</span>
+            </a>
+          </div>
+        </div>
+        <div>
+          <h3 class="footer-title">Quick Navigation</h3>
+          <ul class="footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="services.html">IT Services</a></li>
+            <li><a href="training.html">Training &amp; Internships</a></li>
+            <li><a href="projects.html">Final Year Projects</a></li>
+            <li><a href="electronics.html">Electronics Store</a></li>
+            <li><a href="contact.html">Contact Us</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3 class="footer-title">Solutions &amp; Programs</h3>
+          <ul class="footer-links">
+            <li><a href="services.html">Website &amp; MERN Development</a></li>
+            <li><a href="services.html">Android Apps &amp; UI/UX</a></li>
+            <li><a href="training.html">Full Stack &amp; AI Training</a></li>
+            <li><a href="projects.html">AI, ML &amp; IoT IEEE Projects</a></li>
+            <li><a href="electronics.html">SKIBUITRONICS Components</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3 class="footer-title">Viluppuram Office</h3>
+          <div class="footer-contact-list">
+            <div class="footer-contact-item">
+              <i data-lucide="map-pin"></i>
+              <span>KK Rd, opposite Guru Mahal Road, Arumugam Layout, V. Marudur, Viluppuram, Tamil Nadu 605103.</span>
+            </div>
+            <div class="footer-contact-item">
+              <i data-lucide="phone"></i>
+              <div><a href="tel:+919360182271">+91 93601 82271</a><br /><a href="tel:+919344767092">+91 93447 67092</a></div>
+            </div>
+            <div class="footer-contact-item">
+              <i data-lucide="mail"></i>
+              <a href="mailto:admin@skibui.in">admin@skibui.in</a>
+            </div>
+            <div class="footer-contact-item">
+              <i data-lucide="clock"></i>
+              <span>Mon – Sat: 9:30 AM – 7:00 PM<br />Sunday: By Appointment</span>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 Skibui Technologies. All Rights Reserved.</p>
+        <p>Viluppuram, Tamil Nadu &bull; Software &bull; Training &bull; SKIBUITRONICS</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/validation.js" defer></script>
+  <script src="js/modal.js" defer></script>
+  <script src="js/navigation.js" defer></script>
+  <script src="js/projects.js" defer></script>
+  <script src="js/main.js" defer></script>
+  <script src="js/effects.js" defer></script>
+  <script src="js/enhancements.js" defer></script>
+</body>
+</html>

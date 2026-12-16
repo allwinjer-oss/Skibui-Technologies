@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 420" width="600" height="420">
+  <defs>
+    <linearGradient id="pcbBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0B1324"/>
+      <stop offset="100%" stop-color="#2a1245"/>
+    </linearGradient>
+    <linearGradient id="chipGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f01080"/>
+      <stop offset="100%" stop-color="#f5b800"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="420" rx="24" fill="url(#pcbBg)" stroke="rgba(255,210,63,0.25)" stroke-width="1.5"/>
+  <!-- PCB Traces -->
+  <g stroke="#f5b800" stroke-width="2" fill="none" opacity="0.45">
+    <path d="M80 90 H190 L220 120 H250"/>
+    <path d="M80 140 H165 L205 180 H250"/>
+    <path d="M80 280 H185 L220 245 H250"/>
+    <path d="M350 130 H420 L460 95 H520"/>
+    <path d="M350 210 H445 L485 210 H525"/>
+    <path d="M350 275 H415 L455 315 H520"/>
+    <path d="M300 45 V110"/>
+    <path d="M300 300 V375"/>
+  </g>
+  <!-- Pads -->
+  <g fill="#ffd23f">
+    <circle cx="80" cy="90" r="5"/><circle cx="80" cy="140" r="5"/><circle cx="80" cy="280" r="5"/>
+    <circle cx="520" cy="95" r="5"/><circle cx="525" cy="210" r="5"/><circle cx="520" cy="315" r="5"/>
+    <circle cx="300" cy="45" r="5"/><circle cx="300" cy="375" r="5"/>
+  </g>
+  <!-- Central Microcontroller -->
+  <rect x="230" y="120" width="140" height="170" rx="18" fill="#0f0818" stroke="url(#chipGrad)" stroke-width="3"/>
+  <rect x="256" y="148" width="88" height="88" rx="12" fill="url(#chipGrad)" opacity="0.2" stroke="#ffd23f" stroke-width="1.5"/>
+  <text x="300" y="188" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" font-weight="800" fill="#FFFFFF">SKIBUI</text>
+  <text x="300" y="208" text-anchor="middle" font-family="Arial, sans-serif" font-size="11" font-weight="700" fill="#ffd23f">TRONICS</text>
+  <text x="300" y="264" text-anchor="middle" font-family="Arial, sans-serif" font-size="10" fill="#a99dc6">ESP32 • ARDUINO • PI</text>
+  <!-- Pins -->
+  <g fill="#F59E0B">
+    <rect x="216" y="145" width="14" height="7" rx="2"/><rect x="216" y="170" width="14" height="7" rx="2"/>
+    <rect x="216" y="195" width="14" height="7" rx="2"/><rect x="216" y="220" width="14" height="7" rx="2"/>
+    <rect x="216" y="245" width="14" height="7" rx="2"/>
+    <rect x="370" y="145" width="14" height="7" rx="2"/><rect x="370" y="170" width="14" height="7" rx="2"/>
+    <rect x="370" y="195" width="14" height="7" rx="2"/><rect x="370" y="220" width="14" height="7" rx="2"/>
+    <rect x="370" y="245" width="14" height="7" rx="2"/>
+  </g>
+  <!-- Corner Badges -->
+  <rect x="36" y="328" width="160" height="56" rx="12" fill="rgba(255,255,255,0.07)" stroke="rgba(255,255,255,0.12)"/>
+  <text x="52" y="352" font-family="Arial, sans-serif" font-size="12" font-weight="700" fill="#FFFFFF">Tested Hardware</text>
+  <text x="52" y="370" font-family="Arial, sans-serif" font-size="11" fill="#a99dc6">Lab-verified modules</text>
+  <rect x="404" y="34" width="160" height="56" rx="12" fill="rgba(255,255,255,0.07)" stroke="rgba(255,255,255,0.12)"/>
+  <text x="420" y="58" font-family="Arial, sans-serif" font-size="12" font-weight="700" fill="#FFFFFF">Viluppuram Store</text>
+  <text x="420" y="76" font-family="Arial, sans-serif" font-size="11" fill="#ffd23f">Same-day pickup ready</text>
+</svg>

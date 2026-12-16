@@ -1,0 +1,22 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" width="640" height="400">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0f0818"/>
+      <stop offset="100%" stop-color="#231338"/>
+    </linearGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="rgba(255,255,255,0.06)" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="640" height="400" fill="url(#bg)"/>
+  <rect width="640" height="400" fill="url(#grid)"/>
+  <circle cx="540" cy="70" r="140" fill="#f5b800" opacity="0.14"/>
+  <circle cx="90" cy="340" r="120" fill="#f01080" opacity="0.16"/>
+  <g transform="translate(210,78)"><rect x="30" y="25" width="160" height="125" rx="14" fill="#231338" stroke="#f5b800" stroke-width="2"/><rect x="52" y="47" width="116" height="58" rx="8" fill="#0f0818"/><path d="M68 86 L92 66 L112 78 L142 56" fill="none" stroke="#ffd23f" stroke-width="3" stroke-linecap="round"/><circle cx="142" cy="56" r="5" fill="#10B981"/><path d="M88 18 A28 28 0 0 1 132 18" fill="none" stroke="#ffd23f" stroke-width="2.5"/><path d="M98 10 A16 16 0 0 1 122 10" fill="none" stroke="#ff8a3d" stroke-width="2.5"/><rect x="55" y="155" width="10" height="18" rx="2" fill="#F59E0B"/><rect x="85" y="155" width="10" height="18" rx="2" fill="#F59E0B"/><rect x="115" y="155" width="10" height="18" rx="2" fill="#F59E0B"/><rect x="145" y="155" width="10" height="18" rx="2" fill="#F59E0B"/></g>
+  <rect x="28" y="26" width="184" height="30" rx="15" fill="rgba(255,255,255,0.1)" stroke="rgba(255,255,255,0.2)"/>
+  <circle cx="46" cy="41" r="5" fill="#f5b800"/>
+  <text x="60" y="45" font-family="Arial, sans-serif" font-size="12" font-weight="700" fill="#3a2a55">IoT &amp; EMBEDDED</text>
+  <rect x="28" y="302" width="584" height="72" rx="14" fill="rgba(15,23,42,0.75)" stroke="rgba(255,255,255,0.14)"/>
+  <text x="48" y="334" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#FFFFFF">ESP32 Home Automation</text>
+  <text x="48" y="358" font-family="Arial, sans-serif" font-size="13" fill="#a99dc6">ESP32 &#8226; Relays &#8226; MQTT Mobile App</text>
+</svg>

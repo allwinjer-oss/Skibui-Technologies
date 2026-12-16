@@ -1,0 +1,101 @@
+/* ==========================================================================
+   Home page motion: real technology logos + richer animated backgrounds
+   ========================================================================== */
+@property --amb1 { syntax: "<color>"; inherits: true; initial-value: #f01080; }
+@property --amb2 { syntax: "<color>"; inherits: true; initial-value: #ffd23f; }
+@property --amb3 { syntax: "<color>"; inherits: true; initial-value: #8a1fd6; }
+
+/* ---------- Orbit chips now carry the real logos (kept upright while orbiting) ---------- */
+.orbit-chip { width: 70px; height: 70px; border-radius: 20px; gap: 3px; background: #fff !important; border-color: rgba(255,255,255,.9) !important;
+  box-shadow: 0 14px 34px rgba(0,0,0,.45), 0 0 0 1px rgba(255,255,255,.5), 0 0 24px rgba(240,16,128,.2) !important; }
+.orbit-chip img { display: block; max-width: 40px; max-height: 34px; width: auto; height: auto; object-fit: contain; }
+.orbit-chip small { margin-top: 0; color: #3b2d55 !important; font: 700 .5rem/1 var(--font-body); letter-spacing: .02em; }
+.orbit-track-one .orbit-chip { animation: skUpright 30s linear infinite; }
+.orbit-track-two .orbit-chip { animation: skUprightRev 23s linear infinite; }
+@keyframes skUpright { from { rotate: 0deg; } to { rotate: -360deg; } }
+@keyframes skUprightRev { from { rotate: 0deg; } to { rotate: 360deg; } }
+.orbit-chip::after { content: ""; position: absolute; inset: -1px; border-radius: inherit; pointer-events: none;
+  background: linear-gradient(120deg, transparent 30%, rgba(255,255,255,.9) 50%, transparent 70%); background-size: 250% 100%;
+  mix-blend-mode: overlay; animation: skChipShine 5s ease-in-out infinite; }
+@keyframes skChipShine { 0% { background-position: 150% 0; } 60%,100% { background-position: -100% 0; } }
+@media (max-width: 768px) { .orbit-chip { width: 54px; height: 54px; border-radius: 16px; } .orbit-chip img { max-width: 30px; max-height: 26px; } .orbit-chip small { font-size: .42rem; } }
+@media (max-width: 480px) { .orbit-chip { width: 48px; height: 48px; } .orbit-chip img { max-width: 27px; max-height: 23px; } .orbit-chip small { display: none; } }
+
+/* ---------- Scroll-linked ambient background ---------- */
+.sk-ambient { position: fixed; inset: 0; z-index: 0; pointer-events: none; overflow: hidden; --p: 0;
+  transition: --amb1 1.6s ease, --amb2 1.6s ease, --amb3 1.6s ease; }
+.sk-ambient i { position: absolute; border-radius: 50%; filter: blur(90px); opacity: .5; will-change: transform;
+  transition: transform 1.4s cubic-bezier(.2,.8,.2,1); }
+.sk-ambient i:nth-child(1) { width: 60vw; height: 60vw; left: -15vw; top: -10vw; background: radial-gradient(circle, var(--amb1), transparent 68%);
+  transform: translate(calc(var(--p) * 55vw), calc(var(--p) * 30vh)); animation: skAmbA 22s ease-in-out infinite; }
+.sk-ambient i:nth-child(2) { width: 50vw; height: 50vw; right: -12vw; top: 20vh; background: radial-gradient(circle, var(--amb2), transparent 68%); opacity: .3;
+  transform: translate(calc(var(--p) * -45vw), calc(var(--p) * -25vh)); animation: skAmbB 28s ease-in-out infinite; }
+.sk-ambient i:nth-child(3) { width: 56vw; height: 56vw; left: 20vw; bottom: -25vw; background: radial-gradient(circle, var(--amb3), transparent 68%); opacity: .45;
+  transform: translate(calc(var(--p) * 30vw), calc(var(--p) * -35vh)); animation: skAmbA 26s ease-in-out -8s infinite reverse; }
+@keyframes skAmbA { 0%,100% { scale: 1; rotate: 0deg; } 50% { scale: 1.25; rotate: 25deg; } }
+@keyframes skAmbB { 0%,100% { scale: 1.1; } 50% { scale: .85; } }
+body.sk-has-ambient { background-color: #0d0816; }
+body.sk-has-ambient main > .section-white,
+body.sk-has-ambient main > .section-light { background-color: transparent; }
+body.sk-has-ambient main > .section-light { background-image: none; }
+body.sk-has-ambient .section-white::before, body.sk-has-ambient .section-light::before { display: none; }
+/* soft glass band so text stays crisp over moving colour */
+body.sk-has-ambient main > .section-white, body.sk-has-ambient main > .section-light { backdrop-filter: saturate(1.1); }
+body.sk-has-ambient main > section { position: relative; z-index: 1; }
+
+/* ---------- Hero: aurora + rising tech-logo field ---------- */
+.sk-aurora { position: absolute; inset: 0; z-index: -1; overflow: hidden; pointer-events: none; }
+.sk-aurora i { position: absolute; border-radius: 50%; filter: blur(70px); mix-blend-mode: screen; }
+.sk-aurora i:nth-child(1) { width: 46vw; height: 46vw; left: -8vw; top: -14vw; background: radial-gradient(circle, rgba(240,16,128,.5), transparent 65%); animation: skAurora1 14s ease-in-out infinite; }
+.sk-aurora i:nth-child(2) { width: 38vw; height: 38vw; right: 4vw; top: 8vw; background: radial-gradient(circle, rgba(255,210,63,.34), transparent 65%); animation: skAurora2 18s ease-in-out infinite; }
+.sk-aurora i:nth-child(3) { width: 44vw; height: 44vw; left: 30vw; bottom: -22vw; background: radial-gradient(circle, rgba(138,31,214,.55), transparent 65%); animation: skAurora3 16s ease-in-out infinite; }
+@keyframes skAurora1 { 0%,100% { transform: translate(0,0) scale(1); } 33% { transform: translate(18vw, 10vw) scale(1.2); } 66% { transform: translate(6vw, 20vw) scale(.9); } }
+@keyframes skAurora2 { 0%,100% { transform: translate(0,0) scale(1); } 50% { transform: translate(-22vw, 14vw) scale(1.3); } }
+@keyframes skAurora3 { 0%,100% { transform: translate(0,0) scale(1); } 40% { transform: translate(-20vw, -8vw) scale(1.25); } 75% { transform: translate(12vw, -14vw) scale(.9); } }
+
+.sk-logo-field { position: absolute; inset: 0; z-index: -1; overflow: hidden; pointer-events: none; }
+.sk-logo-field img { position: absolute; bottom: -80px; width: var(--s, 40px); height: auto; opacity: var(--o, .16);
+  filter: blur(var(--b, 0px)) saturate(1.2); animation: skLogoRise var(--d, 26s) linear var(--dl, 0s) infinite; will-change: transform; }
+@keyframes skLogoRise {
+  0% { transform: translate3d(0, 0, 0) rotate(0deg); opacity: 0; }
+  10% { opacity: var(--o, .16); }
+  50% { transform: translate3d(var(--sway, 30px), calc(var(--rise, 900px) * -.5), 0) rotate(calc(var(--rot, 40deg) * .5)); }
+  90% { opacity: var(--o, .16); }
+  100% { transform: translate3d(calc(var(--sway, 30px) * -.6), calc(var(--rise, 900px) * -1), 0) rotate(var(--rot, 40deg)); opacity: 0; }
+}
+.sk-logo-field.paused img, .sk-aurora.paused i { animation-play-state: paused; }
+
+/* ---------- Technology marquee strip ---------- */
+.sk-tech { position: relative; z-index: 1; padding: 54px 0 58px; background: linear-gradient(180deg, #0d0816, #120a1f); overflow: hidden; border-block: 1px solid rgba(255,255,255,.06); }
+.sk-tech-title { text-align: center; margin: 0 16px 28px; font: 700 .95rem/1.3 var(--font-heading); letter-spacing: .14em; text-transform: uppercase; color: #b7aad3; }
+.sk-tech-viewport { overflow: hidden; -webkit-mask-image: linear-gradient(90deg, transparent, #000 10%, #000 90%, transparent); mask-image: linear-gradient(90deg, transparent, #000 10%, #000 90%, transparent); }
+.sk-tech-track { display: flex; gap: 22px; width: max-content; list-style: none; padding: 6px 0; animation: skTechScroll 38s linear infinite; }
+.sk-tech-viewport:hover .sk-tech-track { animation-play-state: paused; }
+@keyframes skTechScroll { to { transform: translateX(calc(-50% - 11px)); } }
+.sk-tech-chip { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 10px; width: 132px; height: 124px; border-radius: 22px;
+  background: #fff; box-shadow: 0 14px 30px rgba(0,0,0,.4); transition: transform .4s cubic-bezier(.34,1.56,.64,1), box-shadow .4s ease; }
+.sk-tech-chip img { height: 52px; width: auto; max-width: 86px; object-fit: contain; transition: transform .4s cubic-bezier(.34,1.56,.64,1); }
+.sk-tech-chip span { font: 700 .82rem/1 var(--font-heading); color: #231338; }
+.sk-tech-chip:hover { transform: translateY(-10px) scale(1.06); box-shadow: 0 24px 44px rgba(240,16,128,.4), 0 0 0 2px #ffd23f; }
+.sk-tech-chip:hover img { transform: scale(1.15) rotate(-4deg); }
+
+/* ---------- Loader: logo parade ---------- */
+.sk-loader-techs { display: flex; flex-wrap: wrap; justify-content: center; gap: 12px; max-width: min(640px, 90vw); margin-top: 6px; }
+.sk-loader-techs span { display: grid; place-items: center; width: 52px; height: 52px; border-radius: 15px; background: #fff;
+  box-shadow: 0 10px 26px rgba(0,0,0,.45), 0 0 18px rgba(240,16,128,.25); opacity: 0;
+  animation: skTechPop .7s cubic-bezier(.34,1.56,.64,1) both; animation-delay: calc(.45s + var(--k) * .11s); }
+.sk-loader-techs img { max-width: 30px; max-height: 30px; object-fit: contain; }
+@keyframes skTechPop { from { opacity: 0; transform: translateY(40px) scale(.3) rotate(-25deg); } to { opacity: 1; transform: none; } }
+
+/* ---------- Section handover: animated colour sweep on headers ---------- */
+body.sk-has-ambient .section-header { position: relative; }
+body.sk-has-ambient .section-header::after { content: ""; display: block; width: 0; height: 3px; margin: 22px auto 0; border-radius: 3px;
+  background: linear-gradient(90deg, #ffd23f, #ff5a1f, #f01080, #8a1fd6); transition: width 1.1s cubic-bezier(.2,.8,.2,1) .35s; }
+body.sk-has-ambient .section-header.fx-visible::after, body.sk-has-ambient [data-reveal].revealed.section-header::after { width: 90px; }
+
+@media (max-width: 768px) { .sk-tech-chip { width: 108px; height: 106px; } .sk-tech-chip img { height: 42px; } }
+@media (prefers-reduced-motion: reduce) {
+  .sk-ambient i, .sk-aurora i, .sk-logo-field img, .sk-tech-track, .orbit-chip, .orbit-chip::after { animation: none !important; }
+  .sk-logo-field { display: none; }
+  .sk-tech-viewport { overflow-x: auto; }
+}

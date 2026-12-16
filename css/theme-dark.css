@@ -1,0 +1,150 @@
+/* ==========================================================================
+   Skibui Dark Theme — palette drawn from the logo
+   Yellow #ffd23f · Orange #ff5a1f · Hot pink #f01080 · Violet #8a1fd6
+   on deep plum #0d0816. Loaded after every other stylesheet.
+   ========================================================================== */
+:root {
+  --sk-navy: linear-gradient(135deg, #0d0718 0%, #1c0b33 55%, #2a0b3d 100%);
+  --brand-spectrum: linear-gradient(100deg, #ffd23f 0%, #ff8a3d 28%, #f01080 62%, #a020f0 100%);
+}
+html, body { background-color: #0d0816; color-scheme: dark; }
+body { color: #cbc0e0; }
+::selection { background: #f01080; color: #fff; }
+::-webkit-scrollbar { width: 11px; } ::-webkit-scrollbar-track { background: #0d0816; }
+::-webkit-scrollbar-thumb { background: linear-gradient(#f01080, #8a1fd6); border-radius: 8px; border: 2px solid #0d0816; }
+
+/* Sections */
+.section-white { background-color: #0d0816; }
+.section-light { background-color: #120a1f; background-image: var(--gradient-soft); }
+.section-white::before { background: radial-gradient(circle, rgba(138,31,214,.28), transparent 70%); }
+.section-light::before { background: radial-gradient(circle, rgba(240,16,128,.2), transparent 70%); }
+
+/* Hero */
+.hero {
+  background:
+    radial-gradient(ellipse at 82% 42%, rgba(240,16,128,.20), transparent 40%),
+    radial-gradient(ellipse at 8% 8%, rgba(255,210,63,.10), transparent 36%),
+    radial-gradient(ellipse at 40% 100%, rgba(138,31,214,.22), transparent 50%),
+    linear-gradient(180deg, #120a1f 0%, #0d0816 100%);
+}
+.hero::before { background-image: linear-gradient(rgba(255,255,255,.04) 1px, transparent 1px), linear-gradient(90deg, rgba(255,255,255,.04) 1px, transparent 1px); }
+.hero-code-marquee { background: linear-gradient(90deg, rgba(240,16,128,.04), rgba(240,16,128,.16), rgba(255,210,63,.06)); border-block-color: rgba(255,255,255,.1); }
+.hero-code-track { color: #ffd23f; }
+.hero-code-track b { color: #f01080; }
+.hero-badge { background: rgba(240,16,128,.12); border-color: rgba(240,16,128,.4); color: #ffb3dc; }
+.hero-badge::after { background: linear-gradient(90deg, transparent, rgba(255,255,255,.25), transparent); }
+.hero-trust { border-top-color: rgba(255,255,255,.12); }
+.hero-visual .floating-stat { background: rgba(28,16,46,.82); border: 1px solid rgba(255,255,255,.14); box-shadow: 0 16px 42px rgba(0,0,0,.5); }
+.hero-visual .dashboard-frame { background: linear-gradient(145deg, #1a0d30 0%, #2a1245 100%); box-shadow: 0 30px 80px rgba(0,0,0,.6), 0 0 0 1px rgba(255,255,255,.1), 0 0 70px rgba(240,16,128,.18); }
+.orbit-ring { border-color: rgba(240,16,128,.3); }
+.orbit-ring-two { border-color: rgba(255,210,63,.3); }
+.orbit-halo { background: radial-gradient(circle, rgba(240,16,128,.22), rgba(138,31,214,.14) 42%, transparent 70%); }
+.orbit-chip { background: rgba(34,20,56,.92); border-color: rgba(255,255,255,.16); box-shadow: 0 12px 28px rgba(0,0,0,.45), inset 0 1px 0 rgba(255,255,255,.12); }
+.orbit-chip small { color: #cbc0e0; }
+
+/* Brand gradient text (yellow -> orange -> pink -> violet) */
+.text-gradient, .page-hero .text-gradient, .section-navy .text-gradient {
+  background-image: linear-gradient(100deg, #ffd23f 0%, #ff8a3d 25%, #f01080 55%, #b030f0 80%, #ffd23f 100%);
+  background-size: 250% auto;
+}
+
+/* Navbar */
+.navbar { background: rgba(13,8,22,.82); border-bottom: 1px solid rgba(255,255,255,.08); backdrop-filter: blur(16px); }
+.navbar.scrolled { background: rgba(13,8,22,.94); box-shadow: 0 10px 40px rgba(0,0,0,.5); }
+.nav-link { color: #cbc0e0; }
+.nav-link:hover { color: #fff; background: rgba(240,16,128,.14); }
+.nav-link.active { color: #fff; background: rgba(240,16,128,.18); }
+.mobile-menu { background: rgba(18,10,31,.98); border-color: rgba(255,255,255,.08); }
+.nav-toggle { background: #170e26; border-color: #34224d; color: #fff; }
+.brand-logo-box { background: #fff; box-shadow: 0 0 0 1px rgba(255,255,255,.2), 0 6px 22px rgba(240,16,128,.35); }
+.brand-name { color: #fff; }
+
+/* Cards & surfaces */
+.glass-card, .service-card, .course-card, .project-card, .product-card, .feature-card, .testimonial-card, .form-card, .contact-item-card, .map-illustration-card, .faq-item {
+  background: linear-gradient(160deg, rgba(34,20,56,.85), rgba(23,14,38,.92));
+  border-color: rgba(255,255,255,.09);
+}
+.glass-card:hover, .service-card:hover, .course-card:hover, .project-card:hover, .product-card:hover { border-color: rgba(240,16,128,.5); }
+.sk-tilt:hover { box-shadow: 0 30px 60px -12px rgba(0,0,0,.7), 0 0 40px -6px rgba(240,16,128,.35), 0 0 0 1px rgba(240,16,128,.3); }
+.glass-card::after, .service-card::after, .course-card::after, .project-card::after, .product-card::after, .feature-card::after {
+  background: radial-gradient(260px circle at var(--spot-x,50%) var(--spot-y,50%), rgba(255,210,63,.12), transparent 68%);
+}
+.glass-card::before, .dark-card::before, .service-card::before, .course-card::before, .project-card::before, .product-card::before {
+  background: conic-gradient(from var(--sk-angle, 0deg), transparent 0 50%, #ffd23f 68%, #f01080 84%, #8a1fd6 94%, transparent);
+}
+.dark-card { background: linear-gradient(160deg, rgba(255,255,255,.07), rgba(255,255,255,.02)); border-color: rgba(255,255,255,.1); }
+.icon-box { box-shadow: 0 8px 20px -6px rgba(240,16,128,.45); }
+.icon-box { background: rgba(240,16,128,.16); color: #ff8cc6; border: 1px solid rgba(240,16,128,.35); }
+.icon-box.cyan { background: rgba(255,210,63,.13); color: #ffd23f; border-color: rgba(255,210,63,.38); box-shadow: 0 8px 20px -6px rgba(255,210,63,.35); }
+.icon-box.gradient { background: var(--gradient-primary); color: #fff; border-color: transparent; }
+.floating-stat-icon { background: rgba(240,16,128,.18); color: #ff8cc6; border: 1px solid rgba(240,16,128,.35); }
+.floating-stat-icon.cyan { background: rgba(255,210,63,.14); color: #ffd23f; border-color: rgba(255,210,63,.38); }
+.glass-card:hover .icon-box, .dark-card:hover .icon-box, .contact-item-card:hover .icon-box { box-shadow: 0 14px 30px -6px rgba(255,210,63,.55); }
+.tag, .tag-blue, .tag-cyan, .domain-badge { border-color: rgba(255,255,255,.1); }
+.tag-blue { background: rgba(240,16,128,.14); color: #ff9ccf; }
+.tag-cyan { background: rgba(255,210,63,.12); color: #ffd23f; }
+.card-media { background: #1a1029; border-color: rgba(255,255,255,.08); }
+.stars { color: #ffd23f; }
+.testimonial-quote { color: #e6def4; }
+.author-avatar { background: var(--gradient-primary); color: #fff; }
+
+/* Section headings / badges */
+.section-badge { background: rgba(240,16,128,.12); border-color: rgba(240,16,128,.35); color: #ff9ccf; }
+.section-badge::before { background: #ffd23f; }
+.section-title, h1, h2, h3, h4 { color: #fff; }
+.section-subtitle { color: #b7aad3; }
+
+/* Buttons */
+.btn-primary { background-image: linear-gradient(120deg, #ff5a1f 0%, #f01080 55%, #8a1fd6 100%); background-size: 180% 100%; color: #fff; box-shadow: 0 12px 28px -8px rgba(240,16,128,.6); }
+.btn-primary:hover { box-shadow: 0 16px 38px -8px rgba(255,138,61,.6); }
+.btn-lg.btn-primary { animation-name: skGlowPulseBrand; }
+@keyframes skGlowPulseBrand { 0%,100% { box-shadow: 0 12px 28px -8px rgba(240,16,128,.55); } 50% { box-shadow: 0 14px 44px -4px rgba(255,138,61,.6); } }
+.btn-secondary { background: rgba(255,255,255,.06); border: 1px solid rgba(255,255,255,.2); color: #fff; }
+.btn-secondary:hover { background: rgba(255,255,255,.12); border-color: #ffd23f; }
+.btn-outline-light { border-color: rgba(255,255,255,.35); color: #fff; }
+.filter-btn { background: rgba(255,255,255,.05); border-color: rgba(255,255,255,.12); color: #d5cce8; }
+.filter-btn:hover { border-color: #f01080; color: #fff; }
+.filter-btn.active { background: var(--gradient-primary); border-color: transparent; color: #fff; box-shadow: 0 10px 26px -6px rgba(240,16,128,.6); }
+
+/* Forms & modals */
+.form-control { background: #120a1f; border-color: #34224d; color: #fff; }
+.form-control::placeholder { color: #7f7298; }
+.form-control:focus { border-color: #f01080; box-shadow: 0 0 0 4px rgba(240,16,128,.2); outline: none; }
+.form-label { color: #e6def4; }
+.modal-backdrop { background: rgba(5,2,10,.78); }
+.modal-dialog, .modal { background: #170e26; border: 1px solid rgba(255,255,255,.1); box-shadow: 0 40px 90px rgba(0,0,0,.7); }
+.modal-header, .modal-footer { border-color: #34224d; }
+.modal-close { background: rgba(255,255,255,.07); color: #fff; }
+.faq-question { color: #fff; }
+.faq-answer-inner { color: #cbc0e0; }
+
+/* Dark sections: stats band, page heroes, banner, footer */
+.sk-stats { background: var(--sk-navy); }
+.sk-stat-num { background: linear-gradient(180deg, #fff 20%, #ffd23f); -webkit-background-clip: text; background-clip: text; color: transparent; }
+.sk-stat-icon { background: rgba(255,210,63,.1); border-color: rgba(255,210,63,.35); color: #ffd23f; }
+.section-navy { background: var(--gradient-navy); }
+.page-hero { background: var(--gradient-navy); }
+.page-hero::before { background: radial-gradient(circle, rgba(240,16,128,.3), transparent 70%); }
+.skibuitronics-banner { background: linear-gradient(135deg, #1c0b33, #3a0f4a 60%, #5a0f55); }
+.footer { background: #07040f; border-top: 1px solid rgba(255,255,255,.06); }
+.footer::before { background-image: linear-gradient(90deg, #ffd23f, #ff5a1f, #f01080, #8a1fd6, #ffd23f); background-size: 300% 100%; }
+.footer-links a:hover, .footer-contact-item a:hover { color: #ffd23f; }
+
+/* Cursor glow, back-to-top, progress */
+.sk-cursor-glow { background: radial-gradient(circle, rgba(240,16,128,.16), rgba(138,31,214,.07) 40%, transparent 68%); }
+.sk-top { background: #170e26; color: #ffd23f; box-shadow: 0 12px 30px rgba(0,0,0,.55); }
+.sk-top svg.ring .bg { stroke: #34224d; }
+.page-progress { background: linear-gradient(90deg, #ffd23f, #ff5a1f, #f01080, #8a1fd6); box-shadow: 0 0 14px rgba(240,16,128,.7); }
+.sk-curtain > i { background: var(--sk-navy); }
+.sk-loader-bar b { background: linear-gradient(90deg, #ffd23f, #f01080, #8a1fd6); box-shadow: 0 0 14px #f01080; }
+.sk-loader-logo::before, .sk-loader-logo::after { border-color: rgba(255,210,63,.55); }
+.sk-loader-name span { color: #ffd23f; }
+html.sk-cover::before { background: #0d0718; }
+
+
+/* Readable links / pills on dark */
+.contact-pill { background: rgba(240,16,128,.14); color: #ffb3dc; border: 1px solid rgba(240,16,128,.3); }
+.contact-pill:hover { background: rgba(240,16,128,.28); color: #fff; }
+.hardware-chip { background: rgba(255,210,63,.1); border-color: rgba(255,210,63,.35); color: #ffd23f; }
+a { text-decoration-color: currentColor; }
+.section-subtitle a, .faq-answer-inner a { color: #ff8cc6 !important; }
